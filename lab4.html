@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Themed Layout</title>
+  <link rel="stylesheet" href="style4.css">
+</head>
+<body class="light-theme">
+  <header>
+    <h1>Startup Dashboard</h1>
+    <button id="themeToggle">Switch Theme</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Welcome!</h2>
+      <p>This is a themed layout built using SCSS and CSS custom properties. You can switch between light and dark themes.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Startup Inc.</p>
+  </footer>
+
+  <script>
+    const button = document.getElementById('themeToggle');
+    const body = document.body;
+
+    button.addEventListener('click', () => {
+      body.classList.toggle('dark-theme');
+      body.classList.toggle('light-theme');
+    });
+  </script>
+</body>
+</html>
